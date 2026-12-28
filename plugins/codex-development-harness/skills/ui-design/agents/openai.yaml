@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI設計"
+  short_description: "画面と操作を設計し、確認したい問いを試せるUIモックを作る"
+  default_prompt: "$codex-development-harness:ui-design を使って、利用場面に沿った画面設計と確認用モックを作成してください。"

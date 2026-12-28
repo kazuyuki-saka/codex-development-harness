@@ -1,0 +1,4 @@
+interface:
+  display_name: "プロジェクト管理"
+  short_description: "メインが必要な専門スキル・委譲範囲・依存関係を整理し、成果を統合する"
+  default_prompt: "$codex-development-harness:project-manager を使って、依頼の担当・依存関係・完了条件を整理して進めてください。"

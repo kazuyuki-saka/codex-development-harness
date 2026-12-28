@@ -1,14 +1,14 @@
 {
-  "name": "development-skills",
+  "name": "codex-development-harness",
   "interface": {
-    "displayName": "開発スキル"
+    "displayName": "Codex Development Harness"
   },
   "plugins": [
     {
-      "name": "system-development",
+      "name": "codex-development-harness",
       "source": {
         "source": "local",
-        "path": "./plugins/system-development"
+        "path": "./plugins/codex-development-harness"
       },
       "policy": {
         "installation": "AVAILABLE",

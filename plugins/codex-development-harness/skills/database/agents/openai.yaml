@@ -1,0 +1,4 @@
+interface:
+  display_name: "データベース・データ設計"
+  short_description: "データの整合性と移行・保持・復旧を設計し、保存先全体を確認する"
+  default_prompt: "$codex-development-harness:database を使って、データの意味と整合性、移行・復旧への影響を確認して設計してください。"

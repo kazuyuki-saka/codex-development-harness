@@ -1,0 +1,4 @@
+interface:
+  display_name: "デプロイ"
+  short_description: "反映する版と環境を確認し、移行・稼働確認・復旧まで整える"
+  default_prompt: "$codex-development-harness:deployment を使って、対象版と環境のリリース準備・実施条件・復旧手順を確認してください。"

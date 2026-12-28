@@ -1,4 +1,0 @@
-interface:
-  display_name: "運用・障害対応"
-  short_description: "稼働後の障害・復旧・保守・廃止を調整し、専門担当へつなぐ"
-  default_prompt: "$system-development:operations を使って、稼働状況や運用課題を整理し、必要な対応と復旧条件を明確にしてください。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "テスト"
+  short_description: "受入条件と守る性質に沿って横断検証を行い、結果と限界を残す"
+  default_prompt: "$codex-development-harness:testing を使って、受入条件と変更リスクに応じた検証を計画し、許可された範囲で実施してください。"

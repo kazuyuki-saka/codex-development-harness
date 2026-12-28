@@ -1,4 +1,0 @@
-interface:
-  display_name: "プロダクトパートナー"
-  short_description: "メインが依頼者の目的と達成条件を整理し、確認できた成果を直接返す"
-  default_prompt: "$system-development:product-partner を使って、作りたいシステムや困りごとを対話しながら具体化してください。"

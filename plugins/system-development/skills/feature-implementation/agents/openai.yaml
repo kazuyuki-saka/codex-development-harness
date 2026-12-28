@@ -1,4 +1,0 @@
-interface:
-  display_name: "個別機能実装"
-  short_description: "機能を実装し、なぜその方式・順序・タイミングなのかを残す"
-  default_prompt: "$system-development:feature-implementation を使って、機能仕様と設計意図を確認し、必要な実装と検証を行ってください。"

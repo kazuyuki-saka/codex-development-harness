@@ -1,6 +1,0 @@
-{
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "system-development",
-  "version": "1.0.1-rc.21-local",
-  "description": "要件・設計・実装・検証・運用を支援する13の開発スキルと共通作業契約。"
-}

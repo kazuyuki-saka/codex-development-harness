@@ -1,0 +1,4 @@
+interface:
+  display_name: "要件・仕様"
+  short_description: "業務の意味と受入条件を明確にし、合意・仮説・未決事項を分ける"
+  default_prompt: "$codex-development-harness:requirements を使って、要望を業務ルールと確認可能な受入条件に整理してください。"
