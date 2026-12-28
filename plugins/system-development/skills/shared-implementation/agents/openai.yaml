@@ -1,0 +1,4 @@
+interface:
+  display_name: "共通機能実装"
+  short_description: "共通コードの意図と利用契約を保ち、複数の利用側まで確認する"
+  default_prompt: "$system-development:shared-implementation を使って、利用側の契約と設計理由を確認し、共通機能を実装してください。"

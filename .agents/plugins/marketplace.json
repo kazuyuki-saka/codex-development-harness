@@ -1,0 +1,20 @@
+{
+  "name": "development-skills",
+  "interface": {
+    "displayName": "開発スキル"
+  },
+  "plugins": [
+    {
+      "name": "system-development",
+      "source": {
+        "source": "local",
+        "path": "./plugins/system-development"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

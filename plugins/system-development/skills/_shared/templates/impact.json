@@ -1,0 +1,41 @@
+{
+  "request_id": "",
+  "tasks": [
+    {
+      "request_id": "",
+      "title": "",
+      "owner": "メイン",
+      "status": "ready",
+      "acceptance": "",
+      "result": ""
+    }
+  ],
+  "areas": {
+    "spec": {
+      "decision": "investigate",
+      "reason": "",
+      "evidence": []
+    },
+    "db": {
+      "decision": "investigate",
+      "reason": "",
+      "evidence": []
+    },
+    "ui": {
+      "decision": "investigate",
+      "reason": "",
+      "evidence": []
+    },
+    "test": {
+      "decision": "investigate",
+      "reason": "",
+      "evidence": []
+    },
+    "review": {
+      "decision": "investigate",
+      "reason": "",
+      "evidence": []
+    }
+  },
+  "diff_sha256": ""
+}

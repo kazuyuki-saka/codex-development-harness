@@ -1,0 +1,4 @@
+interface:
+  display_name: "レビュー"
+  short_description: "局所の正しさと全体の整合を確認し、根拠付きの指摘を残す"
+  default_prompt: "$system-development:review を使って、変更の目的・設計意図・関連する契約と検証証拠をレビューしてください。"
