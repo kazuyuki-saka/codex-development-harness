@@ -37,7 +37,13 @@ codex plugin list --json
 
 ## 導入先との境界
 
-導入先の AGENTS.md はこの配布物に含めません。スキルの認識に追記は不要です。配布元と利用版は上記の一覧の marketplaceSource と version で確認できます。共通手順は各スキルから [共通作業契約](plugins/codex-development-harness/skills/_shared/work-contract.md) を参照します。毎回のスキル使用を指示する場合やプロジェクト固有の起動・検証手順を指定する場合は、導入先で管理します。導入だけで全依頼への適用が強制されるわけではありません。旧版のパスを指定している場合は、移行時に実際のスキルパスを基準とした参照に見直してください。
+スキルの認識に `AGENTS.md` の追記は不要です。プラグインの導入だけで、すべての依頼にスキルが適用されるわけではありません。配布元と利用版は上記の一覧の `marketplaceSource` と `version` で確認できます。
+
+### システム開発で毎回スキルを使う場合（任意）
+
+導入先の `AGENTS.md` に、[推奨記載例](plugins/codex-development-harness/skills/_shared/install.md#agentsmd-の推奨記載例) の指示を追加してください。対象となる依頼と着手時の手順を指定できます。プロジェクト固有の起動・検証手順も導入先で管理します。配布プラグインは導入先の `AGENTS.md` を作成・上書きしません。
+
+各スキルが [共通作業契約](plugins/codex-development-harness/skills/_shared/work-contract.md) への参照を管理します。導入先にはプラグイン名と作業方針を記載すれば、内部ファイルの移動やインストール先の変更に合わせて指示を書き換える手間を省けます。
 
 検査にはGitとPython 3が必要です。[検査手順](plugins/codex-development-harness/skills/_shared/impact-check.md)のCI例は任意です。フックやコンテナ設定の追加、外部サービスの設定変更は行いません。
 
